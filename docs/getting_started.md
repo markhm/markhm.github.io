@@ -40,8 +40,6 @@ JetBrains, the maker of IntelliJ IDEA, asks for 8 GB of memory and 10 GB of free
 2. Unzip it. On Windows, click it with the right mouse button and choose **Extract All**. On a Mac, double-click it.
 3. Put the folder in a place where you can find it again, such as your documents.
 
-Biology has only one exercise so far, and it starts with an empty file. So if Java is new for you, begin with physics or chemistry.
-
 ## Step 3: open it
 
 1. In IntelliJ IDEA, click **Open**. Is there already a project on your screen? Then use the menu: **File > Open**.
@@ -70,7 +68,7 @@ You need Java 25 or newer. IntelliJ can download it for you.
 |---|---|
 | Physics | `EverydayPhysics` |
 | Chemistry | `EverydayChemistry` |
-| Biology | `WhyDoYouHaveAHeart` |
+| Biology | `BloodCells` |
 
 3. Click the green triangle next to `main`, and choose **Run**.
 
@@ -85,7 +83,7 @@ In summer, the Eiffel Tower is 10.8 cm taller
 Thunder after 3 seconds: the lightning was 1.03 km away
 ```
 
-In chemistry, you see how much water weighs, how much carbon dioxide petrol makes, and more. In both, a window with a chart opens as well. Close it when you have seen it. In biology, you see only that the program has finished, because you are going to write it yourself.
+In chemistry, you see how much water weighs, how much carbon dioxide petrol makes, and more. In both, a window with a chart opens as well. Close it when you have seen it. In biology, you see `null` five times. That is right: the calculations are still missing, and you are going to write them.
 
 It works! Now change something. In physics, throw the ball at 100 km/h instead of 50, and run it again. Does it go twice as high? In chemistry, burn 74 kg of petrol instead of 37.
 
@@ -130,4 +128,4 @@ Read the first red line carefully. It often tells you what is wrong, and in whic
 
 - **Physics:** [The race](https://markhm.github.io/stevin-physics/exercises/docs/level-1/1_the_race/the_race.html)
 - **Chemistry:** [What are you made of?](https://markhm.github.io/vant-hoff-chemistry/exercises/docs/level-1/1_what_are_you_made_of/what_are_you_made_of.html)
-- **Biology:** [Why do you have a heart?](https://markhm.github.io/van-leeuwenhoek-biology/docs/why_do_you_have_a_heart.html)
+- **Biology:** [How many blood cells do you make every second?](https://markhm.github.io/van-leeuwenhoek-biology/docs/blood_cells.html)

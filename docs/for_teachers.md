@@ -10,7 +10,7 @@ They work for science lessons in which students can program a little, and for pr
 |---|---|---|
 | [Stevin Physics](https://markhm.github.io/stevin-physics/) | 20 | [Choose a physics exercise](https://markhm.github.io/stevin-physics/docs/for_teachers.html) |
 | [Van 't Hoff Chemistry](https://markhm.github.io/vant-hoff-chemistry/) | 10 | [Choose a chemistry exercise](https://markhm.github.io/vant-hoff-chemistry/docs/for_teachers.html) |
-| [Van Leeuwenhoek Biology](https://markhm.github.io/van-leeuwenhoek-biology/) | 1, just started | [About the biology exercise](https://markhm.github.io/van-leeuwenhoek-biology/docs/for_teachers.html) |
+| [Van Leeuwenhoek Biology](https://markhm.github.io/van-leeuwenhoek-biology/) | 4, just started | [Choose a biology exercise](https://markhm.github.io/van-leeuwenhoek-biology/docs/for_teachers.html) |
 
 Those pages show what students learn in each exercise, what they can try for real, and which questions you can discuss.
 
