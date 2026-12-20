@@ -36,6 +36,7 @@ JetBrains, the maker of IntelliJ IDEA, asks for 8 GB of memory and 10 GB of free
 | Physics | [Stevin Physics](https://github.com/markhm/stevin-physics/archive/refs/heads/master.zip) | `stevin-physics-master` |
 | Chemistry | [Van 't Hoff Chemistry](https://github.com/markhm/vant-hoff-chemistry/archive/refs/heads/master.zip) | `vant-hoff-chemistry-master` |
 | Biology | [Van Leeuwenhoek Biology](https://github.com/markhm/van-leeuwenhoek-biology/archive/refs/heads/master.zip) | `van-leeuwenhoek-biology-master` |
+| Maths | [Huygens Maths](https://github.com/markhm/huygens-maths/archive/refs/heads/master.zip) | `huygens-maths-master` |
 
 2. Unzip it. On Windows, click it with the right mouse button and choose **Extract All**. On a Mac, double-click it.
 3. Put the folder in a place where you can find it again, such as your documents.
@@ -69,6 +70,7 @@ You need Java 25 or newer. IntelliJ can download it for you.
 | Physics | `EverydayPhysics` |
 | Chemistry | `EverydayChemistry` |
 | Biology | `BloodCells` |
+| Maths | `TheSameBirthday` |
 
 3. Click the green triangle next to `main`, and choose **Run**.
 
@@ -83,7 +85,7 @@ In summer, the Eiffel Tower is 10.8 cm taller
 Thunder after 3 seconds: the lightning was 1.03 km away
 ```
 
-In chemistry, you see how much water weighs, how much carbon dioxide petrol makes, and more. In both, a window with a chart opens as well. Close it when you have seen it. In biology, you see `null` five times. That is right: the calculations are still missing, and you are going to write them.
+In chemistry, you see how much water weighs, how much carbon dioxide petrol makes, and more. In both, a window with a chart opens as well. Close it when you have seen it. In biology and maths, you see mostly `null`. That is right: the calculations are still missing, and you are going to write them.
 
 It works! Now change something. In physics, throw the ball at 100 km/h instead of 50, and run it again. Does it go twice as high? In chemistry, burn 74 kg of petrol instead of 37.
 
@@ -120,7 +122,7 @@ DJUnits is not there yet. Check that you are online, and that IntelliJ is not bu
 <details>
 <summary>Something else</summary>
 
-Read the first red line carefully. It often tells you what is wrong, and in which line of the program. Still stuck? Ask us on GitHub, at [physics](https://github.com/markhm/stevin-physics/issues), [chemistry](https://github.com/markhm/vant-hoff-chemistry/issues) or [biology](https://github.com/markhm/van-leeuwenhoek-biology/issues), and copy that red line into your question. You need a GitHub account for that, so you can also ask a parent or teacher to do it.
+Read the first red line carefully. It often tells you what is wrong, and in which line of the program. Still stuck? Ask us on GitHub, at [physics](https://github.com/markhm/stevin-physics/issues), [chemistry](https://github.com/markhm/vant-hoff-chemistry/issues), [biology](https://github.com/markhm/van-leeuwenhoek-biology/issues) or [maths](https://github.com/markhm/huygens-maths/issues), and copy that red line into your question. You need a GitHub account for that, so you can also ask a parent or teacher to do it.
 
 </details>
 
@@ -129,3 +131,4 @@ Read the first red line carefully. It often tells you what is wrong, and in whic
 - **Physics:** [The race](https://markhm.github.io/stevin-physics/exercises/docs/level-1/1_the_race/the_race.html)
 - **Chemistry:** [What are you made of?](https://markhm.github.io/vant-hoff-chemistry/exercises/docs/level-1/1_what_are_you_made_of/what_are_you_made_of.html)
 - **Biology:** [How many blood cells do you make every second?](https://markhm.github.io/van-leeuwenhoek-biology/docs/blood_cells.html)
+- **Maths:** [Three doors](https://markhm.github.io/huygens-maths/exercises/docs/level-1/1_three_doors/three_doors.html)

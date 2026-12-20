@@ -4,16 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Learn and play with science, in Java</title>
-  <meta name="description" content="Physics, chemistry and biology. Free projects with exercises and formulas, from about 13 years old.">
+  <meta name="description" content="Physics, chemistry, biology and maths. Free projects with exercises and formulas, from about 13 years old.">
   <!-- How a link to this page looks on LinkedIn, WhatsApp and so on -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://markhm.github.io/">
   <meta property="og:title" content="Learn and play with science, in Java">
-  <meta property="og:description" content="Exercises and formulas for physics, chemistry and biology, free for everybody.">
+  <meta property="og:description" content="Exercises and formulas for physics, chemistry, biology and maths, free for everybody.">
   <meta property="og:image" content="https://markhm.github.io/preview.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="627">
-  <meta property="og:image:alt" content="Stevin Physics, with a chain of balls around a triangle, Van ’t Hoff Chemistry, with a small periodic table, and Van Leeuwenhoek Biology, with bacteria under a microscope">
+  <meta property="og:image:alt" content="Stevin Physics, with a chain of balls around a triangle, Van ’t Hoff Chemistry, with a small periodic table, Van Leeuwenhoek Biology, with bacteria under a microscope, and Huygens Maths, with a die">
   <meta name="twitter:card" content="summary_large_image">
   <style>
     /* The same colors as the other websites. The computer decides between light and dark, unless you choose */
@@ -30,7 +30,7 @@
     .theme { position: absolute; top: 1rem; right: 1.25rem; font: inherit; font-size: .88rem; font-weight: 600; color: var(--accent); background: var(--box); border: 1px solid var(--line); border-radius: 8px; padding: .3rem .8rem; cursor: pointer; }
     .theme:hover { border-color: var(--accent); }
     .theme[hidden] { display: none; }
-    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1.5rem; }
+    .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
     .cards article { display: flex; flex-direction: column; background: var(--box); border: 1px solid var(--line); border-radius: 12px; padding: 1.5rem; }
     .cards svg { display: block; width: 100%; height: 13rem; margin-bottom: 1.25rem; }
     .cards h2 { font-size: 1.6rem; line-height: 1.2; margin: 0 0 .5rem; }
@@ -43,12 +43,17 @@
     .go .main { display: block; width: fit-content; margin: 0 0 .75rem; background: var(--accent); color: var(--bg); text-decoration: none; font-weight: 600; padding: .5rem 1rem; border-radius: 8px; }
     .same { max-width: 42rem; margin: 1.25rem 0 0; }
     .cards + .same { margin-top: 2.5rem; }
+    @media (max-width: 42rem) { .cards { grid-template-columns: minmax(0, 1fr); } }
     @media (max-width: 40rem) { body { padding-top: 4.5rem; } h1 { font-size: 2.1rem; } .lead { font-size: 1.15rem; } }
     .cards .count { margin: 0 0 .5rem; } .count span { background: var(--tint); color: var(--count); font-weight: 600; font-size: .88rem; border-radius: 99px; padding: .2rem .75rem; }
     footer { margin-top: 3.5rem; padding-top: 1.25rem; border-top: 1px solid var(--line); color: var(--soft); font-size: .88rem; }
     .lens { fill: var(--bg); stroke: var(--text); stroke-width: 5; }
     .germ { fill: none; stroke: var(--soft); stroke-width: 15; stroke-linecap: round; }
     .hotgerm { stroke: var(--accent); }
+    .side { fill: var(--box); stroke: var(--text); stroke-width: 5; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+    .top { fill: var(--accent); }
+    .pip { fill: var(--text); }
+    .top ~ .pip { fill: var(--bg); }
     .slope { fill: var(--code); stroke: var(--text); stroke-width: 2; stroke-linejoin: round; }
     .chain { fill: none; stroke: var(--soft); stroke-width: 2; }
     .on, .hot { fill: var(--accent); }
@@ -104,11 +109,19 @@
       <p class="about">Just started. About blood, bacteria, your heart, giraffes and hummingbirds. Named after Antonie van Leeuwenhoek from Delft, the first person who saw bacteria, through microscopes that he made himself.</p>
       <p class="go"><a class="main" href="https://markhm.github.io/van-leeuwenhoek-biology/">Go to biology</a> <a href="https://markhm.github.io/van-leeuwenhoek-biology/docs/for_teachers.html">For teachers</a> <a href="https://github.com/markhm/van-leeuwenhoek-biology">Code</a></p>
     </article>
+    <article>
+      <svg viewBox="26 10 234 266" aria-hidden="true"><g transform="matrix(104 60 -104 60 143 23)"><path class="side top" d="M0 0H1V1H0Z"/><circle class="pip" cx="0.25" cy="0.25" r=".1"/><circle class="pip" cx="0.75" cy="0.25" r=".1"/><circle class="pip" cx="0.5" cy="0.5" r=".1"/><circle class="pip" cx="0.25" cy="0.75" r=".1"/><circle class="pip" cx="0.75" cy="0.75" r=".1"/></g><g transform="matrix(104 60 0 120 39 83)"><path class="side " d="M0 0H1V1H0Z"/><circle class="pip" cx="0.25" cy="0.75" r=".1"/><circle class="pip" cx="0.5" cy="0.5" r=".1"/><circle class="pip" cx="0.75" cy="0.25" r=".1"/></g><g transform="matrix(104 -60 0 120 143 143)"><path class="side " d="M0 0H1V1H0Z"/><circle class="pip" cx="0.5" cy="0.5" r=".1"/></g></svg>
+      <p class="count"><span>12 exercises</span></p>
+      <h2><a href="https://markhm.github.io/huygens-maths/">Huygens Maths</a></h2>
+      <p>The host opens a door with a goat. Should you switch? And why should you never be the first to choose a die?</p>
+      <p class="about">Just started. About chance, fractions, secret codes, stars and bridges. Named after Christiaan Huygens from The Hague, who wrote a book about games of chance, and invented the pendulum clock in 1657.</p>
+      <p class="go"><a class="main" href="https://markhm.github.io/huygens-maths/">Go to maths</a> <a href="https://markhm.github.io/huygens-maths/docs/for_teachers.html">For teachers</a> <a href="https://github.com/markhm/huygens-maths">Code</a></p>
+    </article>
   </div>
 
   <p class="same"><strong>Never used Java?</strong> <a href="docs/getting_started.html">Getting started</a> shows you step by step how to install it, and how to run your first program.</p>
   <p class="same"><strong>Are you a teacher, or do you help somebody?</strong> <a href="docs/for_teachers.html">For teachers</a> tells you how the exercises work, and what your school computers need.</p>
-  <p class="same"><strong>All three are strongly typed.</strong> A length, a mass and a speed are not just numbers: each has its own type. If you mix them up, Java tells you before your program runs. That is the work of <a href="https://djunits.org/manual/">DJUnits</a>, by Alexander Verbraeck and colleagues at Delft University of Technology.</p>
+  <p class="same"><strong>All four are strongly typed.</strong> A length, a mass and a chance are not just numbers: each has its own type. If you mix up a length and a mass, Java tells you before your program runs. The types with units are the work of <a href="https://djunits.org/manual/">DJUnits</a>, by Alexander Verbraeck and colleagues at Delft University of Technology. In maths, you make your own types, so that a chance of 400% can’t exist.</p>
 </main>
 <footer>Made by <a href="https://github.com/markhm">Mark Hissink Muller</a>, with the help of AI. Free to use, change and share under the BSD 3-Clause license.</footer>
 <script>
