@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stevin Physics and Van ’t Hoff Chemistry</title>
+  <meta name="description" content="Learn and play with science, in Java. Two free projects with exercises and formulas, from about 13 years old.">
+  <!-- How a link to this page looks on LinkedIn, WhatsApp and so on -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://markhm.github.io/">
+  <meta property="og:title" content="Learn and play with science, in Java">
+  <meta property="og:description" content="Stevin Physics and Van ’t Hoff Chemistry: exercises and formulas, free for everybody.">
+  <meta property="og:image" content="https://markhm.github.io/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="627">
+  <meta property="og:image:alt" content="Stevin Physics, with a chain of balls around a triangle, and Van ’t Hoff Chemistry, with a small periodic table">
+  <meta name="twitter:card" content="summary_large_image">
+  <style>
+    /* The same colors as both websites. The computer decides between light and dark, unless you choose */
+    :root { color-scheme: light dark; --bg: light-dark(#fbfaf7, #1b1d21); --text: light-dark(#24292f, #e4e6ea); --soft: light-dark(#57606a, #a5adb8); --line: light-dark(#d9d6cf, #3b4048); --box: light-dark(#ffffff, #24272c); --accent: light-dark(#b8431f, #ff9a6b); --code: light-dark(#f3f1ea, #2b2f36); }
+    :root[data-theme="light"] { color-scheme: light; }
+    :root[data-theme="dark"] { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    html { font-size: 18px; background: var(--bg); color: var(--text); }
+    body { position: relative; max-width: 62rem; margin: 0 auto; padding: 5rem 1.25rem 3rem; font-family: system-ui, "Segoe UI", Helvetica, Arial, sans-serif; line-height: 1.6; overflow-wrap: break-word; }
+    a { color: var(--accent); }
+    a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    h1 { font-size: 2.6rem; line-height: 1.15; letter-spacing: -.02em; margin: 0 0 .75rem; text-wrap: balance; }
+    .lead { max-width: 42rem; font-size: 1.25rem; line-height: 1.45; margin: 0 0 2.5rem; }
+    .theme { position: absolute; top: 1rem; right: 1.25rem; font: inherit; font-size: .88rem; font-weight: 600; color: var(--accent); background: var(--box); border: 1px solid var(--line); border-radius: 8px; padding: .3rem .8rem; cursor: pointer; }
+    .theme:hover { border-color: var(--accent); }
+    .theme[hidden] { display: none; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1.5rem; }
+    .cards article { display: flex; flex-direction: column; background: var(--box); border: 1px solid var(--line); border-radius: 12px; padding: 1.5rem; }
+    .cards svg { display: block; width: 100%; height: 13rem; margin-bottom: 1.25rem; }
+    .cards h2 { font-size: 1.6rem; line-height: 1.2; margin: 0 0 .5rem; }
+    .cards h2 a { color: inherit; text-decoration: none; }
+    .cards h2 a:hover { text-decoration: underline; }
+    .cards p { margin: 0 0 1rem; }
+    .cards .about { color: var(--soft); font-size: .88rem; line-height: 1.5; }
+    .cards .go { display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; align-items: center; margin: auto 0 0; }
+    .go .main { background: var(--accent); color: var(--bg); text-decoration: none; font-weight: 600; padding: .5rem 1rem; border-radius: 8px; }
+    .same { max-width: 42rem; margin: 2.5rem 0 0; }
+    @media (max-width: 40rem) { body { padding-top: 4.5rem; } h1 { font-size: 2.1rem; } .lead { font-size: 1.15rem; } }
+    footer { margin-top: 3.5rem; padding-top: 1.25rem; border-top: 1px solid var(--line); color: var(--soft); font-size: .88rem; }
+    .slope { fill: var(--code); stroke: var(--text); stroke-width: 2; stroke-linejoin: round; }
+    .chain { fill: none; stroke: var(--soft); stroke-width: 2; }
+    .on, .hot { fill: var(--accent); }
+    .off { fill: var(--box); stroke: var(--soft); stroke-width: 2; }
+    .cell { fill: var(--bg); stroke: var(--line); }
+    .cards text { fill: var(--text); }
+    .cards .light { fill: var(--bg); }
+  </style>
+  <script>
+    // Light or dark, if you have chosen one here or on one of the two websites
+    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+  </script>
+</head>
+<body>
+<button class="theme" type="button" hidden></button>
+<main>
+  <h1>Learn and play with science, in Java</h1>
+  <p class="lead">Every exercise starts with something that you want to know, and you find the answer with a small program. Free for everybody, from about 13 years old.</p>
+
+  <div class="cards">
+    <article>
+      <svg viewBox="0 10 286 278" aria-hidden="true"><polygon class="slope" points="64.2,134.3 196.5,68.1 229.6,134.3"/><polyline class="chain" points="60.6,116.0 101.7,95.4 142.9,74.9 184.0,54.3 214.9,64.6 235.4,105.7 239.1,148.3 222.7,191.3 199.8,231.1 165.2,260.6 120.5,260.6 85.9,231.1 63.0,191.3 46.7,148.3 60.6,116.0"/><circle class="on" cx="60.6" cy="116.0" r="17"/><circle class="on" cx="101.7" cy="95.4" r="17"/><circle class="on" cx="142.9" cy="74.9" r="17"/><circle class="on" cx="184.0" cy="54.3" r="17"/><circle class="on" cx="214.9" cy="64.6" r="17"/><circle class="on" cx="235.4" cy="105.7" r="17"/><circle class="off" cx="46.7" cy="148.3" r="17"/><circle class="off" cx="63.0" cy="191.3" r="17"/><circle class="off" cx="85.9" cy="231.1" r="17"/><circle class="off" cx="120.5" cy="260.6" r="17"/><circle class="off" cx="165.2" cy="260.6" r="17"/><circle class="off" cx="199.8" cy="231.1" r="17"/><circle class="off" cx="222.7" cy="191.3" r="17"/><circle class="off" cx="239.1" cy="148.3" r="17"/></svg>
+      <h2><a href="https://markhm.github.io/stevin-physics/">Stevin Physics</a></h2>
+      <p>How much of a head start do you need to beat Usain Bolt? And can you land on the Moon before your fuel runs out?</p>
+      <p class="about">20 exercises and a library of formulas, about falling, floating, sound, light, electricity and space. Named after Simon Stevin, who dropped two lead balls from a church tower in Delft in 1586.</p>
+      <p class="go"><a class="main" href="https://markhm.github.io/stevin-physics/">Go to physics</a> <a href="https://markhm.github.io/stevin-physics/docs/for_teachers.html">For teachers</a> <a href="https://github.com/markhm/stevin-physics">Code</a></p>
+    </article>
+    <article>
+      <svg viewBox="4 4 312 174" aria-hidden="true">
+          <rect class="cell" x="10" y="10" width="36" height="36" rx="4"/><text x="28" y="34" text-anchor="middle" font-size="14">H</text>
+          <rect class="cell" x="274" y="10" width="36" height="36" rx="4"/><text x="292" y="34" text-anchor="middle" font-size="14">He</text>
+          <rect class="cell" x="10" y="52" width="36" height="36" rx="4"/><text x="28" y="76" text-anchor="middle" font-size="14">Li</text>
+          <rect class="hot" x="142" y="52" width="36" height="36" rx="4"/><text x="160" y="76" text-anchor="middle" font-size="14" class="light">C</text>
+          <rect class="cell" x="186" y="52" width="36" height="36" rx="4"/><text x="204" y="76" text-anchor="middle" font-size="14">N</text>
+          <rect class="hot" x="230" y="52" width="36" height="36" rx="4"/><text x="248" y="76" text-anchor="middle" font-size="14" class="light">O</text>
+          <rect class="cell" x="10" y="94" width="36" height="36" rx="4"/><text x="28" y="118" text-anchor="middle" font-size="14">Na</text>
+          <rect class="cell" x="54" y="94" width="36" height="36" rx="4"/><text x="72" y="118" text-anchor="middle" font-size="14">Mg</text>
+          <rect class="hot" x="142" y="136" width="36" height="36" rx="4"/><text x="160" y="160" text-anchor="middle" font-size="14" class="light">Fe</text>
+          <rect class="cell" x="186" y="136" width="36" height="36" rx="4"/><text x="204" y="160" text-anchor="middle" font-size="14">Cu</text>
+          </svg>
+      <h2><a href="https://markhm.github.io/vant-hoff-chemistry/">Van ’t Hoff Chemistry</a></h2>
+      <p>What are you made of? And how can 37 kg of petrol make more than 110 kg of carbon dioxide?</p>
+      <p class="about">10 exercises, the periodic table and a library of formulas, about atoms, reactions, batteries, acids and gases. Named after Jacobus van ’t Hoff, who won the first Nobel Prize in Chemistry in 1901.</p>
+      <p class="go"><a class="main" href="https://markhm.github.io/vant-hoff-chemistry/">Go to chemistry</a> <a href="https://markhm.github.io/vant-hoff-chemistry/docs/for_teachers.html">For teachers</a> <a href="https://github.com/markhm/vant-hoff-chemistry">Code</a></p>
+    </article>
+  </div>
+
+  <p class="same"><strong>Both are strongly typed.</strong> A length, a mass and a speed are not just numbers: each has its own type. If you mix them up, Java tells you before your program runs. That is the work of <a href="https://djunits.org/manual/">DJUnits</a>, by Alexander Verbraeck and colleagues at Delft University of Technology.</p>
+</main>
+<footer>Made by <a href="https://github.com/markhm">Mark Hissink Muller</a>, with the help of AI. Free to use, change and share under the BSD 3-Clause license.</footer>
+<script>
+  // The button for light or dark. If you choose what your computer uses already, the page follows the computer again
+  const themeButton = document.querySelector('.theme');
+  const computerIsDark = matchMedia('(prefers-color-scheme: dark)');
+
+  function isDark() {
+    const chosen = document.documentElement.dataset.theme;
+    return chosen ? chosen === 'dark' : computerIsDark.matches;
+  }
+
+  function showThemeButton() {
+    themeButton.textContent = isDark() ? '☀ Light' : '☾ Dark';
+    themeButton.setAttribute('aria-label', 'Switch to ' + (isDark() ? 'light' : 'dark') + ' colors');
+  }
+
+  themeButton.addEventListener('click', () => {
+    const dark = !isDark();
+    const theme = dark === computerIsDark.matches ? '' : dark ? 'dark' : 'light';
+    document.documentElement.dataset.theme = theme;
+    try { localStorage.setItem('theme', theme); } catch { /* then only this page changes */ }
+    showThemeButton();
+  });
+  computerIsDark.addEventListener('change', showThemeButton);
+  themeButton.hidden = false;
+  showThemeButton();
+</script>
+</body>
+</html>
