@@ -31,7 +31,6 @@ body { max-width: 62rem; padding-top: 4rem; position: relative; }
 .go .main { background: var(--accent); color: var(--bg); text-decoration: none; font-weight: 600; padding: .6rem 1.1rem; border-radius: 8px; }
 figure { margin: 0; }
 figure svg { display: block; width: 100%; height: auto; }
-.hero > svg { display: block; width: 100%; max-width: 20rem; margin: 0 auto; }
 figcaption, .about { color: var(--soft); font-size: .88rem; line-height: 1.5; }
 
 /* The sections */
@@ -66,7 +65,7 @@ footer { margin-top: 5rem; padding-top: 1.25rem; border-top: 1px solid var(--lin
 @media (max-width: 40rem) { .tabs button { flex: 1; padding: .4rem .25rem .5rem; } .tabs span { display: block; margin: 0; } }
 
 /* Smaller screens */
-@media (max-width: 56rem) { .hero h1 { font-size: 2.6rem; } .hero .long h1 { font-size: 2.4rem; } }
-@media (max-width: 48rem) { body { padding-top: 9rem; } .hero { min-height: 0; } .hero > div { margin-top: 0; } .hero, .two { grid-template-columns: 1fr; } .hero figure { max-width: 24rem; } .hero > svg { max-width: 14rem; } }
+@media (max-width: 61.99rem) { .hero h1 { font-size: 2.6rem; } .hero .long h1 { font-size: 2.4rem; } }
+@media (max-width: 48rem) { body { padding-top: 9rem; } .hero { min-height: 0; } .hero > div { margin-top: 0; } .hero, .two { grid-template-columns: 1fr; } .hero figure { max-width: 24rem; } }
 @media (max-width: 30rem) { .stamp, .long .stamp { right: 0; bottom: calc(100% + .3rem); } }
 @media (max-width: 22rem) { .hero h1 { font-size: 2.3rem; } }
