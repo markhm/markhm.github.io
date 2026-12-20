@@ -8,7 +8,7 @@ cd "$(dirname "$0")/docs"
 button=$(mktemp)
 theme=$(mktemp)
 trap 'rm -f "$button" "$theme"' EXIT
-echo '<nav><a class="home" href="../index.html">← All subjects</a></nav>' > "$button"
+echo '<nav><a class="home" href="../index.html">← All sciences</a></nav>' > "$button"
 
 # Every page gets the colors that you chose on the homepage
 cat > "$theme" <<'END'
