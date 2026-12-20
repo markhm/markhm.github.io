@@ -8,10 +8,10 @@ They work for science and maths lessons in which students can program a little, 
 
 | Subject | Exercises | For teachers |
 |---|---|---|
-| [Stevin Physics](https://markhm.github.io/stevin-physics/) | 25 | [Choose a physics exercise](https://markhm.github.io/stevin-physics/docs/for_teachers.html) |
+| [Stevin Physics](https://markhm.github.io/stevin-physics/) | 26 | [Choose a physics exercise](https://markhm.github.io/stevin-physics/docs/for_teachers.html) |
 | [Van 't Hoff Chemistry](https://markhm.github.io/vant-hoff-chemistry/) | 10 | [Choose a chemistry exercise](https://markhm.github.io/vant-hoff-chemistry/docs/for_teachers.html) |
 | [Van Leeuwenhoek Biology](https://markhm.github.io/van-leeuwenhoek-biology/) | 9, just started | [Choose a biology exercise](https://markhm.github.io/van-leeuwenhoek-biology/docs/for_teachers.html) |
-| [Huygens Maths](https://markhm.github.io/huygens-maths/) | 12, just started | [Choose a maths exercise](https://markhm.github.io/huygens-maths/docs/for_teachers.html) |
+| [Huygens Maths](https://markhm.github.io/huygens-maths/) | 13, just started | [Choose a maths exercise](https://markhm.github.io/huygens-maths/docs/for_teachers.html) |
 
 Those pages show what students learn in each exercise, what they can try for real, and which questions you can discuss.
 
