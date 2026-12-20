@@ -3,20 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Stevin Physics and Van ’t Hoff Chemistry</title>
-  <meta name="description" content="Learn and play with science, in Java. Two free projects with exercises and formulas, from about 13 years old.">
+  <title>Learn and play with science, in Java</title>
+  <meta name="description" content="Physics, chemistry and biology. Free projects with exercises and formulas, from about 13 years old.">
   <!-- How a link to this page looks on LinkedIn, WhatsApp and so on -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://markhm.github.io/">
   <meta property="og:title" content="Learn and play with science, in Java">
-  <meta property="og:description" content="Stevin Physics and Van ’t Hoff Chemistry: exercises and formulas, free for everybody.">
+  <meta property="og:description" content="Exercises and formulas for physics, chemistry and biology, free for everybody.">
   <meta property="og:image" content="https://markhm.github.io/preview.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="627">
   <meta property="og:image:alt" content="Stevin Physics, with a chain of balls around a triangle, and Van ’t Hoff Chemistry, with a small periodic table">
   <meta name="twitter:card" content="summary_large_image">
   <style>
-    /* The same colors as both websites. The computer decides between light and dark, unless you choose */
+    /* The same colors as the other websites. The computer decides between light and dark, unless you choose */
     :root { color-scheme: light dark; --bg: light-dark(#fbfaf7, #1b1d21); --text: light-dark(#24292f, #e4e6ea); --soft: light-dark(#57606a, #a5adb8); --line: light-dark(#d9d6cf, #3b4048); --box: light-dark(#ffffff, #24272c); --accent: light-dark(#b8431f, #ff9a6b); --code: light-dark(#f3f1ea, #2b2f36); }
     :root[data-theme="light"] { color-scheme: light; }
     :root[data-theme="dark"] { color-scheme: dark; }
@@ -30,7 +30,7 @@
     .theme { position: absolute; top: 1rem; right: 1.25rem; font: inherit; font-size: .88rem; font-weight: 600; color: var(--accent); background: var(--box); border: 1px solid var(--line); border-radius: 8px; padding: .3rem .8rem; cursor: pointer; }
     .theme:hover { border-color: var(--accent); }
     .theme[hidden] { display: none; }
-    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1.5rem; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1.5rem; }
     .cards article { display: flex; flex-direction: column; background: var(--box); border: 1px solid var(--line); border-radius: 12px; padding: 1.5rem; }
     .cards svg { display: block; width: 100%; height: 13rem; margin-bottom: 1.25rem; }
     .cards h2 { font-size: 1.6rem; line-height: 1.2; margin: 0 0 .5rem; }
@@ -43,6 +43,9 @@
     .same { max-width: 42rem; margin: 2.5rem 0 0; }
     @media (max-width: 40rem) { body { padding-top: 4.5rem; } h1 { font-size: 2.1rem; } .lead { font-size: 1.15rem; } }
     footer { margin-top: 3.5rem; padding-top: 1.25rem; border-top: 1px solid var(--line); color: var(--soft); font-size: .88rem; }
+    .lens { fill: var(--bg); stroke: var(--text); stroke-width: 5; }
+    .germ { fill: none; stroke: var(--soft); stroke-width: 15; stroke-linecap: round; }
+    .hotgerm { stroke: var(--accent); }
     .slope { fill: var(--code); stroke: var(--text); stroke-width: 2; stroke-linejoin: round; }
     .chain { fill: none; stroke: var(--soft); stroke-width: 2; }
     .on, .hot { fill: var(--accent); }
@@ -52,7 +55,7 @@
     .cards .light { fill: var(--bg); }
   </style>
   <script>
-    // Light or dark, if you have chosen one here or on one of the two websites
+    // Light or dark, if you have chosen one here or on one of the other websites
     try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
   </script>
 </head>
@@ -88,9 +91,16 @@
       <p class="about">10 exercises, the periodic table and a library of formulas, about atoms, reactions, batteries, acids and gases. Named after Jacobus van ’t Hoff, who won the first Nobel Prize in Chemistry in 1901.</p>
       <p class="go"><a class="main" href="https://markhm.github.io/vant-hoff-chemistry/">Go to chemistry</a> <a href="https://markhm.github.io/vant-hoff-chemistry/docs/for_teachers.html">For teachers</a> <a href="https://github.com/markhm/vant-hoff-chemistry">Code</a></p>
     </article>
+    <article>
+      <svg viewBox="6 6 274 274" aria-hidden="true"><circle class="lens" cx="143" cy="143" r="128"/><path class="germ" transform="translate(95 85) rotate(30)" d="M-14 0H14"/><path class="germ hotgerm" transform="translate(170 70) rotate(-25)" d="M-14 0H14"/><path class="germ" transform="translate(210 130) rotate(60)" d="M-14 0H14"/><path class="germ hotgerm" transform="translate(75 150) rotate(-50)" d="M-14 0H14"/><path class="germ" transform="translate(140 150) rotate(10)" d="M-14 0H14"/><path class="germ hotgerm" transform="translate(185 200) rotate(-15)" d="M-14 0H14"/><path class="germ" transform="translate(110 215) rotate(40)" d="M-14 0H14"/><circle class="off" cx="130" cy="105" r="6"/><circle class="off" cx="141" cy="112" r="6"/><circle class="off" cx="152" cy="106" r="6"/><circle class="off" cx="163" cy="113" r="6"/><circle class="off" cx="150" cy="240" r="6"/><circle class="off" cx="160" cy="247" r="6"/><circle class="off" cx="60" cy="190" r="6"/><path class="chain" d="M205 165q6 -10 12 0t12 0t12 0"/></svg>
+      <h2><a href="https://markhm.github.io/van-leeuwenhoek-biology/">Van Leeuwenhoek Biology</a></h2>
+      <p>Why do you have a heart? And why is a flatworm flat?</p>
+      <p class="about">Just started: one exercise so far, about your heart, oxygen and cells. Named after Antonie van Leeuwenhoek from Delft, the first person who saw bacteria, through microscopes that he made himself.</p>
+      <p class="go"><a class="main" href="https://markhm.github.io/van-leeuwenhoek-biology/">Go to biology</a> <a href="https://github.com/markhm/van-leeuwenhoek-biology">Code</a></p>
+    </article>
   </div>
 
-  <p class="same"><strong>Both are strongly typed.</strong> A length, a mass and a speed are not just numbers: each has its own type. If you mix them up, Java tells you before your program runs. That is the work of <a href="https://djunits.org/manual/">DJUnits</a>, by Alexander Verbraeck and colleagues at Delft University of Technology.</p>
+  <p class="same"><strong>All three are strongly typed.</strong> A length, a mass and a speed are not just numbers: each has its own type. If you mix them up, Java tells you before your program runs. That is the work of <a href="https://djunits.org/manual/">DJUnits</a>, by Alexander Verbraeck and colleagues at Delft University of Technology.</p>
 </main>
 <footer>Made by <a href="https://github.com/markhm">Mark Hissink Muller</a>, with the help of AI. Free to use, change and share under the BSD 3-Clause license.</footer>
 <script>
