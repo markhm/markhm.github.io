@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>This site has moved</title>
+  <script>
+    // Every address that has no page of its own here, such as a picture
+    const subjects = {
+      'stevin-physics': 'physics',
+      'vant-hoff-chemistry': 'chemistry',
+      'van-leeuwenhoek-biology': 'biology',
+      'huygens-maths': 'maths'
+    };
+    const [subject, ...page] = location.pathname.slice(1).split('/');
+    if (Object.hasOwn(subjects, subject)) {
+      const address = [subjects[subject], ...page].join('/');
+      location.replace('https://jquanta.dev/' + address + location.hash);
+    }
+  </script>
+</head>
+<body>
+  <p>This site has moved to <a href="https://jquanta.dev/">jquanta.dev</a>.</p>
+</body>
+</html>
